@@ -1,0 +1,1 @@
+Then export the brief. It reads like a coach wrote it, but every line is generated from the aggregates, with counts and records behind it. Paste it into the team channel before the prep block.

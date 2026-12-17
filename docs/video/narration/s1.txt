@@ -1,0 +1,1 @@
+Every League of Legends series now runs on Fearless draft: a champion you pick in game one is gone for the rest of the series. Coaches track that in spreadsheets. Skyline replaces the spreadsheet with the official GRID match data: one thousand seven hundred and eighteen complete professional drafts, seven hundred and forty-one series, forty-five teams.

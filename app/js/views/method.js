@@ -17,7 +17,7 @@ export function renderMethod(root, state) {
       el("p", {}, `Every number in this app is computed from the official GRID starter kit for this hackathon: ${num(meta.games)} complete Fearless drafts across ${num(meta.series)} series and ${num(meta.teams)} teams, ${meta.dataWindow.first} → ${meta.dataWindow.last}.`),
       el("ul", {},
         el("li", {}, `${num(meta.games)} games carry all 20 draft actions (10 bans, 10 picks); incomplete feeds are dropped rather than patched.`),
-        el("li", {}, `Draft order verified action by action: ${meta.draftOrderCheck.checked} drafts checked, ${meta.draftOrderCheck.mismatches} mismatches (kept, both sides still had 20 legal actions). ${meta.draftOrderCheck.draftsStartingOnRed} drafts had the team labelled red take the first pick; the tool reads the acting side from the feed instead of assuming blue starts.`),
+        el("li", {}, `Draft order verified action by action: ${num(meta.draftOrderCheck.checked)} drafts checked, ${meta.draftOrderCheck.mismatches} mismatches (kept, both sides still had 20 legal actions). ${meta.draftOrderCheck.draftsStartingOnRed} drafts had the team labelled red take the first pick; the tool reads the acting side from the feed instead of assuming blue starts.`),
         el("li", {}, `Fearless check: ${meta.fearlessCheck.multiGameSeries} multi-game series, ${meta.fearlessCheck.seriesWithRepeatedPick} series where a champion was picked twice — the rule holds everywhere, so the board can enforce it with confidence.`),
         el("li", {}, "Only aggregates are published (counts, rates, coefficients). Raw GRID rows never enter this repository."),
       ),
@@ -61,7 +61,7 @@ export function renderMethod(root, state) {
       ),
     ]),
     section("5 · Built with JetBrains", [
-      el("p", {}, "The project is developed as a PyCharm / IntelliJ IDEA project: the Python pipeline is analysed by the JetBrains inspection engine and the project configuration is committed (.idea). See TOOLING.md and AI_SHOWCASE.md in the repository for the exact commands and findings."),
+      el("p", {}, "Skyline is developed as a PyCharm 2025.3 project: the module, Python SDK, code style and a dedicated inspection profile are committed under .idea/, and PyCharm's formatter was run over the whole code base with that style (log in docs/jetbrains/format-run.log). tools/format.sh and tools/inspect.sh wrap the IDE so the same checks run headless; TOOLING.md records exactly what each tool did, including where a full inspection run needs more memory than this build machine had."),
       el("p", { class: "sub" }, "Skyline is an independent hackathon project. Team names and match data belong to their owners; no Riot or Cloud9 artwork is used."),
     ]),
   ));

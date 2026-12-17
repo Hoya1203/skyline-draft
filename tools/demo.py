@@ -37,14 +37,28 @@ def glide(page, x, y, steps=18, pause=0.02):
     time.sleep(pause)
 
 
-def record(browser, name, script):
+def fill(page, seconds):
+    """Keep the frame alive with a gentle scroll instead of freezing on the last one."""
+    end = time.time() + seconds
+    step = 70
+    while time.time() < end:
+        page.mouse.wheel(0, step)
+        step = -step if abs(step) == 70 else 70
+        page.wait_for_timeout(650)
+
+
+def record(browser, name, script, target):
     OUT.mkdir(parents=True, exist_ok=True)
     context = browser.new_context(viewport=SIZE, record_video_dir=str(OUT), record_video_size=SIZE)
     page = context.new_page()
+    started = time.time()
     page.goto(f"http://127.0.0.1:{PORT}/", wait_until="networkidle")
     page.wait_for_timeout(1200)
     script(page)
-    page.wait_for_timeout(500)
+    remaining = target - (time.time() - started)
+    if remaining > 0.5:
+        fill(page, remaining)
+    page.wait_for_timeout(400)
     video = page.video
     context.close()
     path = video.path()
@@ -142,8 +156,9 @@ def main():
             glide(page, 640, 380)
             page.wait_for_timeout(2200)
 
+        targets = {"s1": 22.6, "s2": 16.4, "s3": 21.0, "s4": 15.5, "s5": 11.4, "s6": 19.3}
         for name, script in (("s1", s1), ("s2", s2), ("s3", s3), ("s4", s4), ("s5", s5), ("s6", s6)):
-            record(browser, name, script)
+            record(browser, name, script, targets[name])
         browser.close()
 
 

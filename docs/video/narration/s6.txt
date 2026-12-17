@@ -1,0 +1,1 @@
+The method page is the honest part. The model is trained on twenty twenty-five and tested on twenty twenty-six: draft alone barely beats a coin flip, so the tool shows draft edge next to team strength instead of pretending a draft decides the game. Twenty Python tests, seventeen browser tests, all green.
