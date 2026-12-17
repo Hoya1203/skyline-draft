@@ -1,0 +1,223 @@
+[0.073s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "com.intellij.util.lang.PathClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-17 14:35:12,661 [    682] SEVERE - #c.i.i.p.PluginManager - Problems found loading plugins:
+  Plugin 'AI Playground' (intellij.aiplayground) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Dev Containers' (org.jetbrains.plugins.docker.gateway) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'CSS' (com.intellij.css) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Data Wrangler' (com.intellij.dataWrangler.plugin) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Remote Development Gateway' (com.jetbrains.gateway) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Shared Project Indexes' (intellij.indexing.shared) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'JavaScript and TypeScript' (JavaScript) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Node.js Remote Interpreter' (org.jetbrains.plugins.node-remote-interpreter) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Django' (com.intellij.python.django) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Python' (Pythonid) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'SSH Remote Run' (org.jetbrains.plugins.remote-run) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Tailwind CSS' (com.intellij.tailwindcss) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Time Tracking' (com.intellij.tasks.timeTracking) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'FTP/SFTP/WebDAV Connectivity' (com.jetbrains.plugins.webDeployment) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Sass' (org.jetbrains.plugins.sass) has dependency on 'CSS' which cannot be loaded
+  Plugin 'Polymer & Web Components' (com.intellij.plugins.webcomponents) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'React' (com.intellij.react) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Stylelint' (com.intellij.stylelint) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Vite' (intellij.vitejs) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Less' (org.jetbrains.plugins.less) has dependency on 'CSS' which cannot be loaded
+  Plugin 'Next.js' (intellij.nextjs) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'TSLint' (tslint) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Prettier' (intellij.prettierJS) has dependency on 'com.intellij.modules.javascript' which is not installed
+  Plugin 'Webpack' (intellij.webpack) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Shared Indexes for Python' (intellij.python.sharedIndexes) has module dependency 'intellij.indexing.shared.generator' which cannot be loaded or missing
+  Plugin 'Karma' (Karma) has dependency on 'com.intellij.modules.javascript' which is not installed
+  Plugin 'PostCSS' (org.intellij.plugins.postcss) has dependency on 'CSS' which cannot be loaded
+  Plugin 'Styled Components & Styled JSX' (com.deadlock.scsyntax) has dependency on 'CSS' which cannot be loaded
+  Plugin 'PyScript' (com.jetbrains.python.pyscript) has dependency on 'Python' which cannot be loaded
+  Plugin 'Node.js' (NodeJS) has dependency on 'com.intellij.modules.javascript' which is not installed
+  Plugin 'JavaScript Intention Power Pack' (JSIntentionPowerPack) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Vue.js' (org.jetbrains.plugins.vue) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Angular' (AngularJS) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+java.lang.Throwable: Problems found loading plugins:
+  Plugin 'AI Playground' (intellij.aiplayground) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Dev Containers' (org.jetbrains.plugins.docker.gateway) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'CSS' (com.intellij.css) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Data Wrangler' (com.intellij.dataWrangler.plugin) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Remote Development Gateway' (com.jetbrains.gateway) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Shared Project Indexes' (intellij.indexing.shared) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'JavaScript and TypeScript' (JavaScript) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Node.js Remote Interpreter' (org.jetbrains.plugins.node-remote-interpreter) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Django' (com.intellij.python.django) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Python' (Pythonid) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'SSH Remote Run' (org.jetbrains.plugins.remote-run) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Tailwind CSS' (com.intellij.tailwindcss) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Time Tracking' (com.intellij.tasks.timeTracking) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'FTP/SFTP/WebDAV Connectivity' (com.jetbrains.plugins.webDeployment) requires plugin with id=com.intellij.modules.ultimate to be enabled
+  Plugin 'Sass' (org.jetbrains.plugins.sass) has dependency on 'CSS' which cannot be loaded
+  Plugin 'Polymer & Web Components' (com.intellij.plugins.webcomponents) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'React' (com.intellij.react) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Stylelint' (com.intellij.stylelint) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Vite' (intellij.vitejs) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Less' (org.jetbrains.plugins.less) has dependency on 'CSS' which cannot be loaded
+  Plugin 'Next.js' (intellij.nextjs) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'TSLint' (tslint) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Prettier' (intellij.prettierJS) has dependency on 'com.intellij.modules.javascript' which is not installed
+  Plugin 'Webpack' (intellij.webpack) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Shared Indexes for Python' (intellij.python.sharedIndexes) has module dependency 'intellij.indexing.shared.generator' which cannot be loaded or missing
+  Plugin 'Karma' (Karma) has dependency on 'com.intellij.modules.javascript' which is not installed
+  Plugin 'PostCSS' (org.intellij.plugins.postcss) has dependency on 'CSS' which cannot be loaded
+  Plugin 'Styled Components & Styled JSX' (com.deadlock.scsyntax) has dependency on 'CSS' which cannot be loaded
+  Plugin 'PyScript' (com.jetbrains.python.pyscript) has dependency on 'Python' which cannot be loaded
+  Plugin 'Node.js' (NodeJS) has dependency on 'com.intellij.modules.javascript' which is not installed
+  Plugin 'JavaScript Intention Power Pack' (JSIntentionPowerPack) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Vue.js' (org.jetbrains.plugins.vue) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+  Plugin 'Angular' (AngularJS) has dependency on 'JavaScript and TypeScript' which cannot be loaded
+	at com.intellij.openapi.diagnostic.Logger.error(Logger.java:375)
+	at com.intellij.ide.plugins.PluginManagerCore.preparePluginErrors(PluginManagerCore.kt:331)
+	at com.intellij.ide.plugins.PluginManagerCore.initializePlugins(PluginManagerCore.kt:604)
+	at com.intellij.ide.plugins.PluginManagerCore$initializeAndSetPlugins$2.invokeSuspend(PluginManagerCore.kt:732)
+	at com.intellij.ide.plugins.PluginManagerCore$initializeAndSetPlugins$2.invoke(PluginManagerCore.kt)
+	at com.intellij.ide.plugins.PluginManagerCore$initializeAndSetPlugins$2.invoke(PluginManagerCore.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:44)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:166)
+	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source)
+	at com.intellij.platform.diagnostic.telemetry.impl.TracerKt.span(tracer.kt:56)
+	at com.intellij.idea.Main$startApp$2$1$1.span(Main.kt:99)
+	at com.intellij.diagnostic.CoroutineTracerShim.span$default(CoroutineTracerShim.kt:31)
+	at com.intellij.ide.plugins.PluginManagerCore.initializeAndSetPlugins$intellij_platform_core_impl(PluginManagerCore.kt:730)
+	at com.intellij.ide.plugins.PluginDescriptorLoader$scheduleLoading$pluginSetDeferred$1.invokeSuspend(PluginDescriptorLoader.kt:449)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1194)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:906)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)
+2026-12-17 14:35:12,666 [    687] SEVERE - #c.i.i.p.PluginManager - PyCharm 2025.3  Build #PY-253.28294.336
+2026-12-17 14:35:12,666 [    687] SEVERE - #c.i.i.p.PluginManager - JDK: 21.0.8; VM: OpenJDK 64-Bit Server VM; Vendor: JetBrains s.r.o.
+2026-12-17 14:35:12,666 [    687] SEVERE - #c.i.i.p.PluginManager - OS: Linux
+2026-12-17 14:35:13,313 [   1334]   WARN - c.i.o.u.r.overrides - Conflicting registry key definition for key ide.exceptions.show.interactive: it was defined by plugin com.intellij but redefined by plugin com.intellij. Consider adding overrides="true" for one of the plugins, see the documentation for com.intellij.openapi.util.registry.RegistryKeyBean.overrides for more details.
+PyCharm 2025.3, build PY-253.28294.336 Formatter
+2026-12-17 14:35:13,788 [   1809]   WARN - #c.i.p.c.n.f.MultiRoutingFileSystem - The default filesystem sun.nio.fs.LinuxFileSystem@6998f95a is not class com.intellij.platform.core.nio.fs.MultiRoutingFileSystemProvider
+VM Options:
+java.nio.file.NoSuchFileException: /workspace/.config/JetBrains/PyCharm2025.3/pycharm64.vmoptions
+	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:94)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:108)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:114)
+	at java.base/sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:261)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:420)
+	at java.base/java.nio.file.Files.newInputStream(Files.java:160)
+	at com.intellij.execution.eel.MultiRoutingFileSystemUtils.isMultiRoutingFsEnabled_delegate$lambda$0(MultiRoutingFileSystemUtils.kt:22)
+	at kotlin.SynchronizedLazyImpl.getValue(LazyJVM.kt:86)
+	at com.intellij.execution.eel.MultiRoutingFileSystemUtils.isMultiRoutingFsEnabled(MultiRoutingFileSystemUtils.kt:16)
+	at com.intellij.docker.ijent.DockerEelProvider.tryInitialize(DockerEelProvider.kt:86)
+	at com.intellij.platform.eel.provider.EelInitialization$runEelInitialization$2.invokeSuspend(EelProvider.kt:67)
+	at com.intellij.platform.eel.provider.EelInitialization$runEelInitialization$2.invoke(EelProvider.kt)
+	at com.intellij.platform.eel.provider.EelInitialization$runEelInitialization$2.invoke(EelProvider.kt)
+	at com.intellij.platform.util.coroutines.CollectionsKt$forEachConcurrent$2$1.invokeSuspend(collections.kt:69)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1194)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:906)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)
+
+System properties:
+java.specification.version=21
+sun.jnu.encoding=UTF-8
+sun.arch.data.model=64
+idea.fatal.error.notification=disabled
+pty4j.preferred.native.folder=/workspace/work/jb/lib/pty4j
+java.vendor.url=https://openjdk.org/
+sun.java2d.uiScale.enabled=true
+sun.lwawt.macosx.LWCToolkit.invokeAndWait.disposeOnEDTFree=true
+sun.boot.library.path=/workspace/work/jb/jbr/lib
+sun.java.command=com.intellij.idea.Main format /workspace/work/skyline
+jdk.debug=release
+sun.awt.exception.handler=com.intellij.openapi.application.impl.AWTExceptionHandler
+sun.awt.mac.a11y.tableAccessibleRowCountThreshold=1000
+aether.connector.resumeDownloads=false
+java.specification.vendor=Oracle Corporation
+java.version.date=2025-07-15
+java.home=/workspace/work/jb/jbr
+file.separator=/
+java.vm.compressedOopsMode=32-bit
+line.separator=
+
+java.vm.specification.vendor=Oracle Corporation
+java.specification.name=Java Platform API Specification
+intellij.os.virtualization=KVM
+jbr.virtualization.information=KVM virtualization
+sun.management.compiler=HotSpot 64-Bit Tiered Compilers
+java.runtime.version=21.0.8+9-b1163.69
+user.name=?
+javax.swing.rebaseCssSizeMap=true
+idea.paths.selector=PyCharm2025.3
+sun.java2d.pmoffscreen=false
+sun.awt.noerasebackground=true
+file.encoding=UTF-8
+jnidispatch.path=/workspace/work/jb/lib/jna/amd64/libjnidispatch.so
+idea.popup.weight=heavy
+java.vendor.version=JBR-21.0.8+9-1163.69-jcef
+jna.loaded=true
+java.io.tmpdir=/tmp
+java.version=21.0.8
+jna.noclasspath=true
+java.vm.specification.name=Java Virtual Machine Specification
+native.encoding=UTF-8
+java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+stderr.encoding=UTF-8
+java.vendor=JetBrains s.r.o.
+io.netty.processId=40123
+io.netty.allocator.type=pooled
+sun.io.unicode.encoding=UnicodeLittle
+io.netty.machineId=28:f0:76:ff:fe:16:65:0e
+idea.platform.prefix=Python
+java.util.concurrent.ForkJoinPool.common.parallelism=4
+apple.awt.captureNextAppWinKey=true
+java.class.path=/workspace/work/jb/lib/platform-loader.jar:/workspace/work/jb/lib/util-8.jar:/workspace/work/jb/lib/app.jar:/workspace/work/jb/lib/util.jar:/workspace/work/jb/lib/product-backend.jar:/workspace/work/jb/lib/app-backend.jar:/workspace/work/jb/lib/annotations.jar:/workspace/work/jb/lib/eclipse.lsp4j.debug.jar:/workspace/work/jb/lib/eclipse.lsp4j.jar:/workspace/work/jb/lib/eclipse.lsp4j.jsonrpc.debug.jar:/workspace/work/jb/lib/eclipse.lsp4j.jsonrpc.jar:/workspace/work/jb/lib/external-system-rt.jar:/workspace/work/jb/lib/externalProcess-rt.jar:/workspace/work/jb/lib/forms_rt.jar:/workspace/work/jb/lib/groovy.jar:/workspace/work/jb/lib/javax.activation.jar:/workspace/work/jb/lib/javax.annotation-api.jar:/workspace/work/jb/lib/jaxb-api.jar:/workspace/work/jb/lib/jaxb-runtime.jar:/workspace/work/jb/lib/jps-model.jar:/workspace/work/jb/lib/jsch-agent.jar:/workspace/work/jb/lib/lib-backend.jar:/workspace/work/jb/lib/lib.jar:/workspace/work/jb/lib/module-intellij.libraries.aalto.xml.jar:/workspace/work/jb/lib/module-intellij.libraries.asm.jar:/workspace/work/jb/lib/module-intellij.libraries.asm.tools.jar:/workspace/work/jb/lib/module-intellij.libraries.automaton.jar:/workspace/work/jb/lib/module-intellij.libraries.blockmap.jar:/workspace/work/jb/lib/module-intellij.libraries.bouncy.castle.pgp.jar:/workspace/work/jb/lib/module-intellij.libraries.bouncy.castle.provider.jar:/workspace/work/jb/lib/module-intellij.libraries.caffeine.jar:/workspace/work/jb/lib/module-intellij.libraries.cglib.jar:/workspace/work/jb/lib/module-intellij.libraries.classgraph.jar:/workspace/work/jb/lib/module-intellij.libraries.cli.parser.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.cli.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.codec.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.compress.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.imaging.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.io.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.lang3.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.logging.jar:/workspace/work/jb/lib/module-intellij.libraries.fastutil.jar:/workspace/work/jb/lib/module-intellij.libraries.gson.jar:/workspace/work/jb/lib/module-intellij.libraries.guava.jar:/workspace/work/jb/lib/module-intellij.libraries.hash4j.jar:/workspace/work/jb/lib/module-intellij.libraries.hdr.histogram.jar:/workspace/work/jb/lib/module-intellij.libraries.http.client.jar:/workspace/work/jb/lib/module-intellij.libraries.icu4j.jar:/workspace/work/jb/lib/module-intellij.libraries.imgscalr.jar:/workspace/work/jb/lib/module-intellij.libraries.ini4j.jar:/workspace/work/jb/lib/module-intellij.libraries.ion.jar:/workspace/work/jb/lib/module-intellij.libraries.jackson.databind.jar:/workspace/work/jb/lib/module-intellij.libraries.jackson.dataformat.yaml.jar:/workspace/work/jb/lib/module-intellij.libraries.jackson.jar:/workspace/work/jb/lib/module-intellij.libraries.jackson.jr.objects.jar:/workspace/work/jb/lib/module-intellij.libraries.jackson.module.kotlin.jar:/workspace/work/jb/lib/module-intellij.libraries.java.websocket.jar:/workspace/work/jb/lib/module-intellij.libraries.javax.annotation.jar:/workspace/work/jb/lib/module-intellij.libraries.jaxen.jar:/workspace/work/jb/lib/module-intellij.libraries.jbr.jar:/workspace/work/jb/lib/module-intellij.libraries.jcef.jar:/workspace/work/jb/lib/module-intellij.libraries.jcip.jar:/workspace/work/jb/lib/module-intellij.libraries.jediterm.core.jar:/workspace/work/jb/lib/module-intellij.libraries.jediterm.ui.jar:/workspace/work/jb/lib/module-intellij.libraries.jettison.jar:/workspace/work/jb/lib/module-intellij.libraries.jsonpath.jar:/workspace/work/jb/lib/module-intellij.libraries.jsoup.jar:/workspace/work/jb/lib/module-intellij.libraries.jsvg.jar:/workspace/work/jb/lib/module-intellij.libraries.jvm.native.trusted.roots.jar:/workspace/work/jb/lib/module-intellij.libraries.jzlib.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlin.reflect.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.collections.immutable.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.coroutines.slf4j.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.datetime.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.html.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.io.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.serialization.core.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.serialization.json.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.serialization.protobuf.jar:/workspace/work/jb/lib/module-intellij.libraries.kryo5.jar:/workspace/work/jb/lib/module-intellij.libraries.ktor.client.cio.jar:/workspace/work/jb/lib/module-intellij.libraries.ktor.client.jar:/workspace/work/jb/lib/module-intellij.libraries.ktor.io.jar:/workspace/work/jb/lib/module-intellij.libraries.ktor.network.tls.jar:/workspace/work/jb/lib/module-intellij.libraries.ktor.utils.jar:/workspace/work/jb/lib/module-intellij.libraries.lz4.jar:/workspace/work/jb/lib/module-intellij.libraries.markdown.jar:/workspace/work/jb/lib/module-intellij.libraries.miglayout.swing.jar:/workspace/work/jb/lib/module-intellij.libraries.mvstore.jar:/workspace/work/jb/lib/module-intellij.libraries.oro.matcher.jar:/workspace/work/jb/lib/module-intellij.libraries.proxy.vole.jar:/workspace/work/jb/lib/module-intellij.libraries.pty4j.jar:/workspace/work/jb/lib/module-intellij.libraries.rd.text.jar:/workspace/work/jb/lib/module-intellij.libraries.rhino.jar:/workspace/work/jb/lib/module-intellij.libraries.snakeyaml.engine.jar:/workspace/work/jb/lib/module-intellij.libraries.snakeyaml.jar:/workspace/work/jb/lib/module-intellij.libraries.sshj.jar:/workspace/work/jb/lib/module-intellij.libraries.stream.jar:/workspace/work/jb/lib/module-intellij.libraries.velocity.jar:/workspace/work/jb/lib/module-intellij.libraries.winp.jar:/workspace/work/jb/lib/module-intellij.libraries.xerces.jar:/workspace/work/jb/lib/module-intellij.libraries.xstream.jar:/workspace/work/jb/lib/module-intellij.libraries.xtext.xbase.jar:/workspace/work/jb/lib/module-intellij.libraries.xz.jar:/workspace/work/jb/lib/module-intellij.platform.debugger.impl.rpc.jar:/workspace/work/jb/lib/module-intellij.platform.debugger.impl.shared.jar:/workspace/work/jb/lib/module-intellij.platform.eel.impl.jar:/workspace/work/jb/lib/module-intellij.platform.find.jar:/workspace/work/jb/lib/module-intellij.platform.managed.cache.jar:/workspace/work/jb/lib/module-intellij.platform.polySymbols.backend.jar:/workspace/work/jb/lib/module-intellij.platform.polySymbols.jar:/workspace/work/jb/lib/module-intellij.platform.rpc.topics.jar:/workspace/work/jb/lib/module-intellij.platform.scopes.jar:/workspace/work/jb/lib/module-intellij.platform.vcs.core.jar:/workspace/work/jb/lib/module-intellij.platform.vcs.jar:/workspace/work/jb/lib/module-intellij.platform.vcs.shared.jar:/workspace/work/jb/lib/module-intellij.regexp.jar:/workspace/work/jb/lib/module-intellij.xml.analysis.impl.jar:/workspace/work/jb/lib/module-intellij.xml.analysis.jar:/workspace/work/jb/lib/module-intellij.xml.dom.impl.jar:/workspace/work/jb/lib/module-intellij.xml.dom.jar:/workspace/work/jb/lib/module-intellij.xml.impl.jar:/workspace/work/jb/lib/module-intellij.xml.parser.jar:/workspace/work/jb/lib/module-intellij.xml.psi.impl.jar:/workspace/work/jb/lib/module-intellij.xml.psi.jar:/workspace/work/jb/lib/module-intellij.xml.structureView.impl.jar:/workspace/work/jb/lib/module-intellij.xml.structureView.jar:/workspace/work/jb/lib/module-intellij.xml.syntax.jar:/workspace/work/jb/lib/module-intellij.xml.ui.common.jar:/workspace/work/jb/lib/opentelemetry.jar:/workspace/work/jb/lib/product.jar:/workspace/work/jb/lib/protobuf.jar:/workspace/work/jb/lib/rd.jar:/workspace/work/jb/lib/rhino.jar:/workspace/work/jb/lib/stats.jar:/workspace/work/jb/lib/trove.jar:/workspace/work/jb/lib/util_rt.jar
+java.vm.vendor=JetBrains s.r.o.
+idea.vendor.name=JetBrains
+jb.vmOptionsFile=/workspace/work/jb/bin/pycharm64.vmoptions
+idea.no.launcher=false
+swing.bufferPerWindow=true
+user.timezone=Asia/Seoul
+java.vm.specification.version=21
+os.name=Linux
+apple.laf.useScreenMenuBar=false
+jna.boot.library.path=/workspace/work/jb/lib/jna/amd64
+sun.java.launcher=SUN_STANDARD
+sun.cpu.endian=little
+user.home=/workspace
+user.language=en
+idea.cycle.buffer.size=1024
+io.netty.allocator.numHeapArenas=1
+java.system.class.loader=com.intellij.util.lang.PathClassLoader
+java.awt.headless=true
+io.netty.allocator.numDirectArenas=1
+idea.max.intellisense.filesize=2500
+sun.java2d.d3d=false
+io.netty.allocator.useCacheForAllThreads=false
+stdout.encoding=UTF-8
+awt.toolkit.name=XToolkit
+path.separator=:
+jna.nosys=true
+os.version=6.12.118-guest-1.2
+java.runtime.name=OpenJDK Runtime Environment
+io.netty.allocator.cacheTrimIntervalMillis=600000
+java.vm.name=OpenJDK 64-Bit Server VM
+java.vendor.url.bug=https://bugreport.java.com/bugreport/
+intellij.platform.runtime.repository.path=/workspace/work/jb/modules/module-descriptors.dat
+java.util.concurrent.ForkJoinPool.common.threadFactory=com.intellij.concurrency.IdeaForkJoinWorkerThreadFactory
+user.dir=/workspace/work/skyline
+os.arch=amd64
+io.netty.serviceThreadPrefix=Netty 
+compose.swing.render.on.graphics=true
+idea.dynamic.classpath=false
+java.vm.info=mixed mode, sharing
+java.vm.version=21.0.8+9-b1163.69
+idea.max.content.load.filesize=20000
+javax.swing.JTree.excludeAccessibleChildrenFromClosedNodes=true
+java.class.version=65.0
+splash=true
+
+0 file(s) scanned.
+0 file(s) formatted.

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Skyline — Fearless Draft Intelligence</title>
+<meta name="description" content="Scouting and Fearless Draft preparation for pro League of Legends coaching staffs, built on GRID match data." />
+<link rel="stylesheet" href="assets/app.css" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+      <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#7BE7FF"/><stop offset="1" stop-color="#2E8DFF"/>
+      </linearGradient></defs>
+      <path d="M4 24 L14 6 L18 14 L28 8 L20 26 L16 18 Z" fill="url(#g1)"/>
+    </svg>
+    <div class="brand-text">
+      <span class="brand-name">Skyline</span>
+      <span class="brand-sub">Fearless draft intelligence</span>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Views">
+    <button class="tab is-active" data-view="scout" aria-current="page">Scout</button>
+    <button class="tab" data-view="draft">Draft room</button>
+    <button class="tab" data-view="report">Brief</button>
+    <button class="tab" data-view="method">Method</button>
+  </nav>
+  <div class="dataset-chip" id="dataset-chip" title="Data coverage">
+    <span class="dot"></span><span id="dataset-text">loading data…</span>
+  </div>
+</header>
+
+<main id="main">
+  <section id="view-scout" class="view is-active" aria-label="Scouting"></section>
+  <section id="view-draft" class="view" aria-label="Draft room"></section>
+  <section id="view-report" class="view" aria-label="Scouting brief"></section>
+  <section id="view-method" class="view" aria-label="Method"></section>
+</main>
+
+<footer class="foot">
+  <span>Skyline · built for the Cloud9 x JetBrains Sky's The Limit Hackathon 2026</span>
+  <span class="foot-links">
+    <a href="https://github.com/Hoya1203/skyline-draft" id="repo-link">Source</a>
+    <a href="#method" data-goto="method">How it works</a>
+  </span>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,303 @@
+[0.085s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "com.intellij.util.lang.PathClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-17 14:38:14,385 [   1094]   WARN - #c.i.o.v.n.p.FSRecords - Records storage [/workspace/.cache/JetBrains/PyCharm2025.3/caches/records.dat] was in use by process [OwnershipInfo{owner pid: 6, acquired at: 1797485763196}] which is not exist now (wasn't closed properly/crashed?) -> re-acquiring forcibly
+2026-12-17 14:38:14,401 [   1110]   WARN - #c.i.o.v.n.p.m.c.VFSContentStorageOverMMappedFile - Content map[/workspace/.cache/JetBrains/PyCharm2025.3/caches/content.dat.hashToId] is empty (or dropped) while content storage is not: re-building map from the storage
+2026-12-17 14:38:14,408 [   1117]   WARN - #c.i.o.v.n.p.PersistentFSLoader - [VFS load problem]: VFS wasn't safely shut down: records.wasClosedProperly is false
+2026-12-17 14:38:14,510 [   1219]   WARN - #c.i.o.v.n.p.PersistentFSLoader - [VFS load problem]: NOT_CLOSED_PROPERLY recovered, no problems remain
+2026-12-17 14:38:14,561 [   1270]   WARN - c.i.o.u.r.overrides - Conflicting registry key definition for key ide.exceptions.show.interactive: it was defined by plugin com.intellij but redefined by plugin com.intellij. Consider adding overrides="true" for one of the plugins, see the documentation for com.intellij.openapi.util.registry.RegistryKeyBean.overrides for more details.
+Starting up PyCharm 2025.3 (build PY-253.28294.336)…done.
+Opening project…
+2026-12-17 14:38:14,989 [   1698]   WARN - #c.i.p.c.n.f.MultiRoutingFileSystem - The default filesystem sun.nio.fs.LinuxFileSystem@5afc4cae is not class com.intellij.platform.core.nio.fs.MultiRoutingFileSystemProvider
+VM Options:
+java.nio.file.NoSuchFileException: /workspace/.config/JetBrains/PyCharm2025.3/pycharm64.vmoptions
+	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:94)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:108)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:114)
+	at java.base/sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:261)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:420)
+	at java.base/java.nio.file.Files.newInputStream(Files.java:160)
+	at com.intellij.execution.eel.MultiRoutingFileSystemUtils.isMultiRoutingFsEnabled_delegate$lambda$0(MultiRoutingFileSystemUtils.kt:22)
+	at kotlin.SynchronizedLazyImpl.getValue(LazyJVM.kt:86)
+	at com.intellij.execution.eel.MultiRoutingFileSystemUtils.isMultiRoutingFsEnabled(MultiRoutingFileSystemUtils.kt:16)
+	at com.intellij.docker.ijent.DockerEelProvider.tryInitialize(DockerEelProvider.kt:86)
+	at com.intellij.platform.eel.provider.EelInitialization$runEelInitialization$2.invokeSuspend(EelProvider.kt:67)
+	at com.intellij.platform.eel.provider.EelInitialization$runEelInitialization$2.invoke(EelProvider.kt)
+	at com.intellij.platform.eel.provider.EelInitialization$runEelInitialization$2.invoke(EelProvider.kt)
+	at com.intellij.platform.util.coroutines.CollectionsKt$forEachConcurrent$2$1.invokeSuspend(collections.kt:69)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:263)
+	at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:112)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$BuildersKt__BuildersKt(Builders.kt:85)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingWithParallelismCompensation(Builders.kt:61)
+	at kotlinx.coroutines.BuildersKt.runBlockingWithParallelismCompensation(Unknown Source)
+	at kotlinx.coroutines.internal.intellij.IntellijCoroutines.runBlockingWithParallelismCompensation(intellij.kt:48)
+	at com.intellij.util.IntelliJCoroutinesFacade.runBlockingWithParallelismCompensation(IntelliJCoroutinesFacade.kt:35)
+	at com.intellij.openapi.progress.CoroutinesKt.runBlockingCancellable$lambda$0(coroutines.kt:143)
+	at com.intellij.openapi.progress.ContextKt.prepareIndicatorThreadContext$lambda$1$0(context.kt:110)
+	at com.intellij.concurrency.ThreadContext.resetThreadContext(threadContext.kt:294)
+	at com.intellij.openapi.progress.ContextKt.prepareIndicatorThreadContext$lambda$1(context.kt:109)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.silenceGlobalIndicator(CoreProgressManager.java:1086)
+	at com.intellij.openapi.progress.ContextKt.prepareIndicatorThreadContext(context.kt:108)
+	at com.intellij.openapi.progress.ContextKt.prepareThreadContext(context.kt:79)
+	at com.intellij.openapi.progress.CoroutinesKt.runBlockingCancellable(coroutines.kt:134)
+	at com.intellij.openapi.progress.CoroutinesKt.runBlockingMaybeCancellable(coroutines.kt:197)
+	at com.intellij.ide.impl.ProjectUtilKt.runUnderModalProgressIfIsEdt(ProjectUtil.kt:773)
+	at com.intellij.ide.impl.ProjectUtil.openOrImport(ProjectUtil.kt:156)
+	at com.intellij.ide.impl.ProjectUtil.openOrImport$default(ProjectUtil.kt:154)
+	at com.intellij.ide.impl.ProjectUtil.openOrImport(ProjectUtil.kt)
+	at com.intellij.codeInspection.InspectionApplicationBase.lambda$openProject$0(InspectionApplicationBase.java:270)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.lambda$runProcess$2(CoreProgressManager.java:256)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.lambda$executeProcessUnderProgress$14(CoreProgressManager.java:717)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.registerIndicatorAndRun(CoreProgressManager.java:792)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.computeUnderProgress(CoreProgressManager.java:748)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.executeProcessUnderProgress(CoreProgressManager.java:716)
+	at com.intellij.openapi.progress.impl.ProgressManagerImpl.executeProcessUnderProgress(ProgressManagerImpl.java:75)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.runProcess(CoreProgressManager.java:240)
+	at com.intellij.codeInspection.InspectionApplicationBase.openProject(InspectionApplicationBase.java:269)
+	at com.intellij.codeInspection.InspectionApplicationBase.run(InspectionApplicationBase.java:222)
+	at com.intellij.codeInspection.InspectionApplicationBase.execute(InspectionApplicationBase.java:179)
+	at com.intellij.codeInspection.InspectionApplicationBase.startup(InspectionApplicationBase.java:138)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:507)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1491)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:2073)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2035)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+System properties:
+java.specification.version=21
+sun.jnu.encoding=UTF-8
+sun.arch.data.model=64
+idea.fatal.error.notification=disabled
+pty4j.preferred.native.folder=/workspace/work/jb/lib/pty4j
+java.vendor.url=https://openjdk.org/
+sun.java2d.uiScale.enabled=true
+sun.lwawt.macosx.LWCToolkit.invokeAndWait.disposeOnEDTFree=true
+sun.boot.library.path=/workspace/work/jb/jbr/lib
+sun.java.command=com.intellij.idea.Main inspect /workspace/work/skyline /workspace/work/skyline/.idea/inspectionProfiles/Project_Default.xml /workspace/work/skyline/docs/inspection -v2
+jdk.debug=release
+sun.awt.exception.handler=com.intellij.openapi.application.impl.AWTExceptionHandler
+sun.awt.mac.a11y.tableAccessibleRowCountThreshold=1000
+aether.connector.resumeDownloads=false
+java.specification.vendor=Oracle Corporation
+java.version.date=2025-07-15
+java.home=/workspace/work/jb/jbr
+file.separator=/
+java.vm.compressedOopsMode=32-bit
+line.separator=
+
+java.vm.specification.vendor=Oracle Corporation
+java.specification.name=Java Platform API Specification
+intellij.os.virtualization=KVM
+jbr.virtualization.information=KVM virtualization
+sun.management.compiler=HotSpot 64-Bit Tiered Compilers
+java.runtime.version=21.0.8+9-b1163.69
+user.name=?
+javax.swing.rebaseCssSizeMap=true
+idea.paths.selector=PyCharm2025.3
+sun.java2d.pmoffscreen=false
+sun.awt.noerasebackground=true
+file.encoding=UTF-8
+jnidispatch.path=/workspace/work/jb/lib/jna/amd64/libjnidispatch.so
+idea.popup.weight=heavy
+java.vendor.version=JBR-21.0.8+9-1163.69-jcef
+jna.loaded=true
+java.io.tmpdir=/tmp
+java.version=21.0.8
+jna.noclasspath=true
+java.vm.specification.name=Java Virtual Machine Specification
+native.encoding=UTF-8
+java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+stderr.encoding=UTF-8
+java.vendor=JetBrains s.r.o.
+io.netty.processId=19938
+io.netty.allocator.type=pooled
+sun.io.unicode.encoding=UnicodeLittle
+io.netty.machineId=28:f0:76:ff:fe:16:65:0e
+idea.platform.prefix=Python
+java.util.concurrent.ForkJoinPool.common.parallelism=4
+unknown.sdk.auto=false
+apple.awt.captureNextAppWinKey=true
+java.class.path=/workspace/work/jb/lib/platform-loader.jar:/workspace/work/jb/lib/util-8.jar:/workspace/work/jb/lib/app.jar:/workspace/work/jb/lib/util.jar:/workspace/work/jb/lib/product-backend.jar:/workspace/work/jb/lib/app-backend.jar:/workspace/work/jb/lib/annotations.jar:/workspace/work/jb/lib/eclipse.lsp4j.debug.jar:/workspace/work/jb/lib/eclipse.lsp4j.jar:/workspace/work/jb/lib/eclipse.lsp4j.jsonrpc.debug.jar:/workspace/work/jb/lib/eclipse.lsp4j.jsonrpc.jar:/workspace/work/jb/lib/external-system-rt.jar:/workspace/work/jb/lib/externalProcess-rt.jar:/workspace/work/jb/lib/forms_rt.jar:/workspace/work/jb/lib/groovy.jar:/workspace/work/jb/lib/javax.activation.jar:/workspace/work/jb/lib/javax.annotation-api.jar:/workspace/work/jb/lib/jaxb-api.jar:/workspace/work/jb/lib/jaxb-runtime.jar:/workspace/work/jb/lib/jps-model.jar:/workspace/work/jb/lib/jsch-agent.jar:/workspace/work/jb/lib/lib-backend.jar:/workspace/work/jb/lib/lib.jar:/workspace/work/jb/lib/module-intellij.libraries.aalto.xml.jar:/workspace/work/jb/lib/module-intellij.libraries.asm.jar:/workspace/work/jb/lib/module-intellij.libraries.asm.tools.jar:/workspace/work/jb/lib/module-intellij.libraries.automaton.jar:/workspace/work/jb/lib/module-intellij.libraries.blockmap.jar:/workspace/work/jb/lib/module-intellij.libraries.bouncy.castle.pgp.jar:/workspace/work/jb/lib/module-intellij.libraries.bouncy.castle.provider.jar:/workspace/work/jb/lib/module-intellij.libraries.caffeine.jar:/workspace/work/jb/lib/module-intellij.libraries.cglib.jar:/workspace/work/jb/lib/module-intellij.libraries.classgraph.jar:/workspace/work/jb/lib/module-intellij.libraries.cli.parser.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.cli.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.codec.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.compress.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.imaging.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.io.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.lang3.jar:/workspace/work/jb/lib/module-intellij.libraries.commons.logging.jar:/workspace/work/jb/lib/module-intellij.libraries.fastutil.jar:/workspace/work/jb/lib/module-intellij.libraries.gson.jar:/workspace/work/jb/lib/module-intellij.libraries.guava.jar:/workspace/work/jb/lib/module-intellij.libraries.hash4j.jar:/workspace/work/jb/lib/module-intellij.libraries.hdr.histogram.jar:/workspace/work/jb/lib/module-intellij.libraries.http.client.jar:/workspace/work/jb/lib/module-intellij.libraries.icu4j.jar:/workspace/work/jb/lib/module-intellij.libraries.imgscalr.jar:/workspace/work/jb/lib/module-intellij.libraries.ini4j.jar:/workspace/work/jb/lib/module-intellij.libraries.ion.jar:/workspace/work/jb/lib/module-intellij.libraries.jackson.databind.jar:/workspace/work/jb/lib/module-intellij.libraries.jackson.dataformat.yaml.jar:/workspace/work/jb/lib/module-intellij.libraries.jackson.jar:/workspace/work/jb/lib/module-intellij.libraries.jackson.jr.objects.jar:/workspace/work/jb/lib/module-intellij.libraries.jackson.module.kotlin.jar:/workspace/work/jb/lib/module-intellij.libraries.java.websocket.jar:/workspace/work/jb/lib/module-intellij.libraries.javax.annotation.jar:/workspace/work/jb/lib/module-intellij.libraries.jaxen.jar:/workspace/work/jb/lib/module-intellij.libraries.jbr.jar:/workspace/work/jb/lib/module-intellij.libraries.jcef.jar:/workspace/work/jb/lib/module-intellij.libraries.jcip.jar:/workspace/work/jb/lib/module-intellij.libraries.jediterm.core.jar:/workspace/work/jb/lib/module-intellij.libraries.jediterm.ui.jar:/workspace/work/jb/lib/module-intellij.libraries.jettison.jar:/workspace/work/jb/lib/module-intellij.libraries.jsonpath.jar:/workspace/work/jb/lib/module-intellij.libraries.jsoup.jar:/workspace/work/jb/lib/module-intellij.libraries.jsvg.jar:/workspace/work/jb/lib/module-intellij.libraries.jvm.native.trusted.roots.jar:/workspace/work/jb/lib/module-intellij.libraries.jzlib.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlin.reflect.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.collections.immutable.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.coroutines.slf4j.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.datetime.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.html.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.io.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.serialization.core.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.serialization.json.jar:/workspace/work/jb/lib/module-intellij.libraries.kotlinx.serialization.protobuf.jar:/workspace/work/jb/lib/module-intellij.libraries.kryo5.jar:/workspace/work/jb/lib/module-intellij.libraries.ktor.client.cio.jar:/workspace/work/jb/lib/module-intellij.libraries.ktor.client.jar:/workspace/work/jb/lib/module-intellij.libraries.ktor.io.jar:/workspace/work/jb/lib/module-intellij.libraries.ktor.network.tls.jar:/workspace/work/jb/lib/module-intellij.libraries.ktor.utils.jar:/workspace/work/jb/lib/module-intellij.libraries.lz4.jar:/workspace/work/jb/lib/module-intellij.libraries.markdown.jar:/workspace/work/jb/lib/module-intellij.libraries.miglayout.swing.jar:/workspace/work/jb/lib/module-intellij.libraries.mvstore.jar:/workspace/work/jb/lib/module-intellij.libraries.oro.matcher.jar:/workspace/work/jb/lib/module-intellij.libraries.proxy.vole.jar:/workspace/work/jb/lib/module-intellij.libraries.pty4j.jar:/workspace/work/jb/lib/module-intellij.libraries.rd.text.jar:/workspace/work/jb/lib/module-intellij.libraries.rhino.jar:/workspace/work/jb/lib/module-intellij.libraries.snakeyaml.engine.jar:/workspace/work/jb/lib/module-intellij.libraries.snakeyaml.jar:/workspace/work/jb/lib/module-intellij.libraries.sshj.jar:/workspace/work/jb/lib/module-intellij.libraries.stream.jar:/workspace/work/jb/lib/module-intellij.libraries.velocity.jar:/workspace/work/jb/lib/module-intellij.libraries.winp.jar:/workspace/work/jb/lib/module-intellij.libraries.xerces.jar:/workspace/work/jb/lib/module-intellij.libraries.xstream.jar:/workspace/work/jb/lib/module-intellij.libraries.xtext.xbase.jar:/workspace/work/jb/lib/module-intellij.libraries.xz.jar:/workspace/work/jb/lib/module-intellij.platform.debugger.impl.rpc.jar:/workspace/work/jb/lib/module-intellij.platform.debugger.impl.shared.jar:/workspace/work/jb/lib/module-intellij.platform.eel.impl.jar:/workspace/work/jb/lib/module-intellij.platform.find.jar:/workspace/work/jb/lib/module-intellij.platform.managed.cache.jar:/workspace/work/jb/lib/module-intellij.platform.polySymbols.backend.jar:/workspace/work/jb/lib/module-intellij.platform.polySymbols.jar:/workspace/work/jb/lib/module-intellij.platform.rpc.topics.jar:/workspace/work/jb/lib/module-intellij.platform.scopes.jar:/workspace/work/jb/lib/module-intellij.platform.vcs.core.jar:/workspace/work/jb/lib/module-intellij.platform.vcs.jar:/workspace/work/jb/lib/module-intellij.platform.vcs.shared.jar:/workspace/work/jb/lib/module-intellij.regexp.jar:/workspace/work/jb/lib/module-intellij.xml.analysis.impl.jar:/workspace/work/jb/lib/module-intellij.xml.analysis.jar:/workspace/work/jb/lib/module-intellij.xml.dom.impl.jar:/workspace/work/jb/lib/module-intellij.xml.dom.jar:/workspace/work/jb/lib/module-intellij.xml.impl.jar:/workspace/work/jb/lib/module-intellij.xml.parser.jar:/workspace/work/jb/lib/module-intellij.xml.psi.impl.jar:/workspace/work/jb/lib/module-intellij.xml.psi.jar:/workspace/work/jb/lib/module-intellij.xml.structureView.impl.jar:/workspace/work/jb/lib/module-intellij.xml.structureView.jar:/workspace/work/jb/lib/module-intellij.xml.syntax.jar:/workspace/work/jb/lib/module-intellij.xml.ui.common.jar:/workspace/work/jb/lib/opentelemetry.jar:/workspace/work/jb/lib/product.jar:/workspace/work/jb/lib/protobuf.jar:/workspace/work/jb/lib/rd.jar:/workspace/work/jb/lib/rhino.jar:/workspace/work/jb/lib/stats.jar:/workspace/work/jb/lib/trove.jar:/workspace/work/jb/lib/util_rt.jar
+java.vm.vendor=JetBrains s.r.o.
+idea.vendor.name=JetBrains
+jb.vmOptionsFile=/workspace/work/jb/bin/pycharm64.vmoptions
+idea.no.launcher=false
+swing.bufferPerWindow=true
+user.timezone=Asia/Seoul
+java.vm.specification.version=21
+os.name=Linux
+apple.laf.useScreenMenuBar=false
+jna.boot.library.path=/workspace/work/jb/lib/jna/amd64
+sun.java.launcher=SUN_STANDARD
+sun.cpu.endian=little
+user.home=/workspace
+user.language=en
+idea.cycle.buffer.size=1024
+io.netty.allocator.numHeapArenas=1
+java.system.class.loader=com.intellij.util.lang.PathClassLoader
+java.awt.headless=true
+io.netty.allocator.numDirectArenas=1
+idea.max.intellisense.filesize=2500
+sun.java2d.d3d=false
+io.netty.allocator.useCacheForAllThreads=false
+stdout.encoding=UTF-8
+awt.toolkit.name=XToolkit
+path.separator=:
+jna.nosys=true
+os.version=6.12.118-guest-1.2
+java.runtime.name=OpenJDK Runtime Environment
+io.netty.allocator.cacheTrimIntervalMillis=600000
+java.vm.name=OpenJDK 64-Bit Server VM
+java.vendor.url.bug=https://bugreport.java.com/bugreport/
+intellij.platform.runtime.repository.path=/workspace/work/jb/modules/module-descriptors.dat
+java.util.concurrent.ForkJoinPool.common.threadFactory=com.intellij.concurrency.IdeaForkJoinWorkerThreadFactory
+user.dir=/workspace/work/skyline
+os.arch=amd64
+io.netty.serviceThreadPrefix=Netty 
+compose.swing.render.on.graphics=true
+idea.dynamic.classpath=false
+java.vm.info=mixed mode, sharing
+java.vm.version=21.0.8+9-b1163.69
+idea.max.content.load.filesize=20000
+javax.swing.JTree.excludeAccessibleChildrenFromClosedNodes=true
+java.class.version=65.0
+splash=true
+done.
+Initializing project…Loaded the 'Skyline CI' profile from the file '/workspace/work/skyline/.idea/inspectionProfiles/Project_Default.xml'
+done.
+Inspecting with the 'Skyline CI' profile
+
+Detected 0 package.json files under the project to install dependencies
+2026-12-17 14:38:19,948 [   6657]   WARN - #c.i.s.SpellCheckerManager - Couldn't load dictionary vue.dic with loader 'class org.jetbrains.vuejs.spellchecker.VueSpellcheckingDictionaryProvider'
+2026-12-17 14:38:23,832 [  10541]   WARN - #c.j.p.s.PythonSdkUpdater - Update for SDK Python 3.12 (skyline) failed
+com.intellij.execution.process.ProcessNotCreatedException: Cannot run program "/usr/local": error=13, Permission denied
+	at com.intellij.execution.configurations.GeneralCommandLine.createProcess(GeneralCommandLine.java:421)
+	at com.intellij.execution.target.local.LocalTargetEnvironment.createProcess(LocalTargetEnvironment.java:124)
+	at com.jetbrains.python.run.PythonScripts.execute(PythonScripts.kt:325)
+	at com.jetbrains.python.sdk.PyTargetsIntrospectionFacade.getInterpreterVersion(PyTargetsIntrospectionFacade.kt:49)
+	at com.jetbrains.python.sdk.PythonSdkUpdater$PyUpdateSdkTask.run(PythonSdkUpdater.java:284)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.startTask(CoreProgressManager.java:534)
+	at com.intellij.openapi.progress.impl.ProgressManagerImpl.startTask(ProgressManagerImpl.java:180)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.lambda$runProcessWithProgressInCurrentThread$12(CoreProgressManager.java:670)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.lambda$runProcess$2(CoreProgressManager.java:256)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.lambda$executeProcessUnderProgress$14(CoreProgressManager.java:717)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.registerIndicatorAndRun(CoreProgressManager.java:792)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.computeUnderProgress(CoreProgressManager.java:748)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.executeProcessUnderProgress(CoreProgressManager.java:716)
+	at com.intellij.openapi.progress.impl.ProgressManagerImpl.executeProcessUnderProgress(ProgressManagerImpl.java:75)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.runProcess(CoreProgressManager.java:240)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.runProcessWithProgressInCurrentThread(CoreProgressManager.java:670)
+	at com.intellij.openapi.progress.impl.CoreProgressManager.run(CoreProgressManager.java:466)
+	at com.jetbrains.python.sdk.PythonSdkUpdater.lambda$scheduleUpdate$2(PythonSdkUpdater.java:171)
+	at com.intellij.platform.backend.observation.TrackingUtil$trackActivity$2.invoke(util.kt:49)
+	at com.intellij.platform.backend.observation.TrackingUtil$trackActivity$2.invoke(util.kt:49)
+	at com.intellij.platform.backend.observation.PlatformActivityTrackerService.trackConfigurationActivityBlocking$lambda$0$0(PlatformActivityTrackerService.kt:85)
+	at com.intellij.concurrency.ThreadContext.installThreadContext(threadContext.kt:305)
+	at com.intellij.platform.backend.observation.PlatformActivityTrackerService.trackConfigurationActivityBlocking(PlatformActivityTrackerService.kt:84)
+	at com.intellij.platform.backend.observation.TrackingUtil.trackActivity(util.kt:49)
+	at com.jetbrains.python.sdk.PythonSdkUpdater.scheduleUpdate(PythonSdkUpdater.java:151)
+	at com.jetbrains.python.sdk.PythonSdkUpdater.scheduleUpdate(PythonSdkUpdater.java:200)
+	at com.jetbrains.python.sdk.PythonSdkUpdater.scheduleUpdate(PythonSdkUpdater.java:195)
+	at com.jetbrains.python.sdk.PythonSdkUpdateProjectActivity.execute(PythonSdkUpdateProjectActivity.kt:46)
+	at com.intellij.ide.startup.impl.StartupManagerImplKt$launchActivity$1.invokeSuspend(StartupManagerImpl.kt:511)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1194)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:906)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)
+Caused by: java.io.IOException: Cannot run program "/usr/local": error=13, Permission denied
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1170)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1089)
+	at com.intellij.execution.configurations.GeneralCommandLine.createProcess(GeneralCommandLine.java:568)
+	at com.intellij.execution.configurations.GeneralCommandLine.startProcess(GeneralCommandLine.java:584)
+	at com.intellij.execution.configurations.GeneralCommandLine.startProcess(GeneralCommandLine.java:431)
+	at com.intellij.execution.configurations.GeneralCommandLine.createProcess(GeneralCommandLine.java:401)
+	... 35 more
+Caused by: java.io.IOException: error=13, Permission denied
+	at java.base/java.lang.ProcessImpl.forkAndExec(Native Method)
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:295)
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:225)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1126)
+	... 40 more
+2026-12-17 14:38:29,491 [  16200] SEVERE - #c.i.i.s.i.StartupManagerImpl - Cannot reserve 15835268 bytes of direct buffer memory (allocated: 641762464, limit: 648740864) [Plugin: PythonCore]
+com.intellij.diagnostic.PluginException: Cannot reserve 15835268 bytes of direct buffer memory (allocated: 641762464, limit: 648740864) [Plugin: PythonCore]
+	at com.intellij.ide.startup.impl.StartupManagerImplKt$launchActivity$1.invokeSuspend(StartupManagerImpl.kt:517)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:98)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1194)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:906)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)
+Caused by: java.lang.OutOfMemoryError: Cannot reserve 15835268 bytes of direct buffer memory (allocated: 641762464, limit: 648740864)
+	at java.base/java.nio.Bits.reserveMemory(Bits.java:178)
+	at java.base/java.nio.DirectByteBuffer.<init>(DirectByteBuffer.java:111)
+	at java.base/java.nio.ByteBuffer.allocateDirect(ByteBuffer.java:360)
+	at java.base/sun.nio.ch.Util.getTemporaryDirectBuffer(Util.java:242)
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:94)
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:72)
+	at java.base/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:322)
+	at java.base/sun.nio.ch.ChannelOutputStream.writeFully(ChannelOutputStream.java:68)
+	at java.base/sun.nio.ch.ChannelOutputStream.write(ChannelOutputStream.java:105)
+	at com.intellij.util.io.SafeFileOutputStream.writeData(SafeFileOutputStream.java:159)
+	at com.intellij.util.io.SafeFileOutputStream.close(SafeFileOutputStream.java:127)
+	at java.base/sun.nio.cs.StreamEncoder.implClose(StreamEncoder.java:435)
+	at java.base/sun.nio.cs.StreamEncoder.lockedClose(StreamEncoder.java:237)
+	at java.base/sun.nio.cs.StreamEncoder.close(StreamEncoder.java:222)
+	at java.base/java.io.OutputStreamWriter.close(OutputStreamWriter.java:266)
+	at kotlin.io.CloseableKt.closeFinally(Closeable.kt:46)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache.store(PypiPackageCache.kt:145)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache.access$store(PypiPackageCache.kt:38)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache$refresh$2.invokeSuspend(PypiPackageCache.kt:138)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache$refresh$2.invoke(PypiPackageCache.kt)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache$refresh$2.invoke(PypiPackageCache.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:44)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:166)
+	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache.refresh(PypiPackageCache.kt:133)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache.access$refresh(PypiPackageCache.kt:38)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache$reloadCache$3.invokeSuspend(PypiPackageCache.kt:89)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache$reloadCache$3.invoke(PypiPackageCache.kt)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache$reloadCache$3.invoke(PypiPackageCache.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:44)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:166)
+	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache.reloadCache$suspendImpl(PypiPackageCache.kt:87)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache.reloadCache(PypiPackageCache.kt)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache.reloadCache$default(PypiPackageCache.kt:76)
+	at com.jetbrains.python.packaging.management.PythonPackagesUpdater$execute$2.invokeSuspend(PythonPackagesUpdater.kt:27)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.internal.SoftLimitedDispatcher$Worker.run(SoftLimitedDispatcher.kt:130)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:1188)
+	... 2 more
+2026-12-17 14:38:29,495 [  16204] SEVERE - #c.i.i.s.i.StartupManagerImpl - PyCharm 2025.3  Build #PY-253.28294.336
+2026-12-17 14:38:29,495 [  16204] SEVERE - #c.i.i.s.i.StartupManagerImpl - JDK: 21.0.8; VM: OpenJDK 64-Bit Server VM; Vendor: JetBrains s.r.o.
+2026-12-17 14:38:29,495 [  16204] SEVERE - #c.i.i.s.i.StartupManagerImpl - OS: Linux
+2026-12-17 14:38:29,496 [  16205] SEVERE - #c.i.i.s.i.StartupManagerImpl - Plugin to blame: Python Community Edition version: 253.28294.336
+2026-12-17 14:38:29,496 [  16205] SEVERE - #c.i.i.s.i.StartupManagerImpl - Last Action: 
+2026-12-17 14:39:23,726 [  70435]   WARN - #c.i.u.i.PowerStatus - not a directory: /sys/class/power_supply
+java.io.IOException: not a directory: /sys/class/power_supply
+	at com.intellij.util.io.LinuxPowerService.<init>(PowerStatus.kt:226)
+	at com.intellij.util.io.PowerService$Companion.service_delegate$lambda$0(PowerStatus.kt:38)
+	at kotlin.SynchronizedLazyImpl.getValue(LazyJVM.kt:86)
+	at com.intellij.util.io.PowerService$Companion.getService(PowerStatus.kt:33)
+	at com.intellij.util.io.PowerStatus$Companion.getPowerStatus(PowerStatus.kt:23)
+	at com.intellij.diagnostic.IdeHeartbeatEventReporterService.heartBeatRoutine(IdeHeartbeatEventReporter.kt:129)
+	at com.intellij.diagnostic.IdeHeartbeatEventReporterService.access$heartBeatRoutine(IdeHeartbeatEventReporter.kt:65)
+	at com.intellij.diagnostic.IdeHeartbeatEventReporterService$heartBeatRoutine$1.invokeSuspend(IdeHeartbeatEventReporter.kt)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1194)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:906)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)

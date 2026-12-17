@@ -1,0 +1,51 @@
+<component name="ProjectCodeStyleConfiguration">
+  <code_scheme name="Skyline" version="173">
+    <option name="OTHER_INDENT_OPTIONS">
+      <value>
+        <option name="INDENT_SIZE" value="4" />
+        <option name="TAB_SIZE" value="4" />
+        <option name="USE_TAB_CHARACTER" value="false" />
+        <option name="SMART_TABS" value="false" />
+        <option name="LABEL_INDENT_SIZE" value="0" />
+        <option name="LABEL_INDENT_ABSOLUTE" value="false" />
+        <option name="USE_RELATIVE_INDENTS" value="false" />
+      </value>
+    </option>
+    <option name="LINE_SEPARATOR" value="&#10;" />
+    <option name="RIGHT_MARGIN" value="120" />
+    <Python>
+      <option name="OPTIMIZE_IMPORTS_ON_THE_FLY" value="false" />
+      <option name="FROM_IMPORT_PARENTHESES" value="true" />
+      <option name="NEW_LINE_AFTER_COLON" value="false" />
+      <option name="SPACE_BEFORE_COLON" value="false" />
+      <option name="DICT_NEW_LINE_AFTER_OPENING_BRACE" value="false" />
+      <option name="DICT_NEW_LINE_BEFORE_CLOSING_BRACE" value="false" />
+      <option name="DICT_ALIGN_ON_COLON" value="false" />
+      <option name="DICT_VALUES_ALIGNMENT" value="false" />
+      <option name="DICT_ITEMS_ALIGNMENT" value="false" />
+      <option name="DICT_ALIGNMENT" value="0" />
+      <option name="KEEP_BLANK_LINES_IN_CODE" value="1" />
+      <option name="KEEP_BLANK_LINES_BEFORE_RETURN" value="1" />
+      <option name="BLANK_LINES_AFTER_CLASS" value="1" />
+      <option name="BLANK_LINES_AFTER_TOP_LEVEL_IMPORTS" value="1" />
+      <option name="SPACE_BEFORE_IF_PARENTHESES" value="false" />
+    </Python>
+    <codeStyleSettings language="Python">
+      <option name="RIGHT_MARGIN" value="120" />
+      <option name="BLANK_LINES_AFTER_CLASS" value="1" />
+      <option name="BLANK_LINES_AFTER_TOP_LEVEL_IMPORTS" value="1" />
+      <indentOptions>
+        <option name="INDENT_SIZE" value="4" />
+        <option name="CONTINUATION_INDENT_SIZE" value="8" />
+        <option name="TAB_SIZE" value="4" />
+      </indentOptions>
+    </codeStyleSettings>
+    <codeStyleSettings language="JavaScript">
+      <option name="RIGHT_MARGIN" value="120" />
+      <indentOptions>
+        <option name="INDENT_SIZE" value="2" />
+        <option name="TAB_SIZE" value="2" />
+      </indentOptions>
+    </codeStyleSettings>
+  </code_scheme>
+</component>

@@ -1,0 +1,27 @@
+# GRID hackathon data must never be committed (licence: no redistribution)
+stl-hackathon-2026-grid-starter/
+grid/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# local tooling
+node_modules/
+.wrangler/
+shots/
+*.log
+!docs/jetbrains/*.log
+
+# OS
+.DS_Store
+
+# demo recordings
+docs/video/clips/
